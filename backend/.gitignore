@@ -1,0 +1,11 @@
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Distribution / packaging
+.Python
+env/
+venv/
+*.egg-info/
+.coverage
+.pytest_cache/
